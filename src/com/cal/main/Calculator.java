@@ -62,6 +62,7 @@ public class Calculator {
 		}while(choice!=5);
 		     System.out.println("Calculator Closed");
 		     sc.close();
+		     //System.out.println("Done");
 	}
 
 }
